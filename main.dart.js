@@ -46983,7 +46983,7 @@ if(s>0){q=p.d
 if(q!=null)q.$1(B.d.en(r/s,0,1))}},
 $S:173}
 A.a2F.prototype={
-Wq(a,b){var s=A.hS("https://athennaserver-5c57d33a2f13.herokuapp.com"+a)
+Wq(a,b){var s=A.hS("https://api.effectiveenglishcourse.com"+a)
 return s},
 kT(a){return this.Wq(a,null)},
 eW(a){return A.b0f(this.Wq(a,null))}}
